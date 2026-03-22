@@ -63,3 +63,14 @@ Produce a comprehensive commercial analysis saved as `DECK.md` covering:
 
 ## When done
 Run: openclaw system event --text "Done: Scout has completed the UK Search Fund Marketplace commercial analysis — DECK.md ready for review" --mode now
+
+## Tone & Style Update
+Write this as a founder pitching to a top-tier VC. Compelling narrative, not a dry report.
+
+- Open with the problem in a way that makes the reader feel the pain
+- Make the market size feel inevitable, not manufactured
+- Be honest about risks but show you've thought through them
+- End with a clear "why now, why us, why this will win"
+- Think Sequoia pitch deck energy — crisp, confident, conviction
+
+This is not an academic analysis. It's a document designed to make someone say "I want in."
